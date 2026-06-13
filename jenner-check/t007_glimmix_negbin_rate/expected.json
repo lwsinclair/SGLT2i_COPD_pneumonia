@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-13T22:16:54.720272+00:00",
+  "_captured_run_id": "r_019ec30f190971c095f9954f11ce230d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA copdex_S_anual_final",
+    "NOTE: PROC MEANS",
+    "NOTE: Output dataset A has 2 observations and 4 variables.",
+    "NOTE: PROC MEANS statement used.",
+    "NOTE: PROC PRINT data=A"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

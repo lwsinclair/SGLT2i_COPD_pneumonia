@@ -1,0 +1,57 @@
+
+  Obs  EXPOSURE  _TYPE_  _FREQ_      FU_YR_SUM
+-----  --------  ------  ------  -------------
+    1         0       1      32  20.7999999999
+    2         1       1      35  23.9178082193
+
+     The GLIMMIX Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Distribution              negbin
+Link Function                log
+Estimation Technique        rspl
+Number of Observations        67
+
+       Number of Observations        
+
+Description                     Value
+---------------------------  --------
+Number of Observations Read        67
+Number of Observations Used        67
+
+Covariance Parameter Estimates
+
+Cov Parm   Subject   Estimate
+---------  --------  --------
+Intercept  id          0.0000
+
+                              Least Squares Means                              
+
+exposure  Estimate  Std Error        DF   t Value  Pr > |t|     Lower     Upper
+--------  --------  ---------  --------  --------  --------  --------  --------
+0           0.9540     0.1361        65      7.01    <.0001    0.6823    1.2258
+1           0.5389     0.1562        65      3.45    0.0010    0.2270    0.8508
+
+               Solutions for Fixed Effects               
+
+Effect            Estimate  Std Error   t Value  Pr > |t|
+----------------  --------  ---------  --------  --------
+Intercept           0.9540     0.1361      7.01    <.0001
+C(exposure)[T.1]   -0.4151     0.2071     -2.00    0.0451
+
+      Fit Statistics       
+
+Statistic             Value
+-----------------  --------
+-2 Log Likelihood  204.6237
+AIC                210.6237
+BIC                217.2378
+
+                   Differences of Least Squares Means                   
+
+exposure Comparison  Difference  Std Error        DF   t Value  Pr > |t|
+-------------------  ----------  ---------  --------  --------  --------
+[0] vs [1]               0.4151     0.2071        65      2.00    0.0493
+

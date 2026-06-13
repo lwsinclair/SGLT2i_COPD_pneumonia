@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-13T22:16:46.760398+00:00",
+  "_captured_run_id": "r_019ec30ef8347c03b4b4595c2d07f563",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA COX_severe_first",
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: FORMAT exposuref defined (2 ranges).",
+    "NOTE: PROC LIFETEST data=COX_severe_first",
+    "NOTE: PROC LIFETEST completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

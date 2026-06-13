@@ -1,0 +1,9 @@
+{
+  "bundle": "t001_freq_means_descriptive",
+  "source_file": "Analytic Code_20260409_V2.sas",
+  "source_lines": "4-18",
+  "source_blob_sha": "4452a85c95bbbb859bb8ed2279b8b37a48856e8c",
+  "source_commit": "c107eba3726daaadba5aecf426f54045696a1db7",
+  "tier": "real_data",
+  "notes": "PROC FREQ censor_type*exposure cross-tab + PROC MEANS fu_mo by exposure; mock cohort (40 rows) substitutes for OUTCOME.first_S_COPDEX_final."
+}

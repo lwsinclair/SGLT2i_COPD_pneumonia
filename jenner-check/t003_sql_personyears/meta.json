@@ -1,0 +1,9 @@
+{
+  "bundle": "t003_sql_personyears",
+  "source_file": "Analytic Code_20260409_V2.sas",
+  "source_lines": "36-40",
+  "source_blob_sha": "4452a85c95bbbb859bb8ed2279b8b37a48856e8c",
+  "source_commit": "c107eba3726daaadba5aecf426f54045696a1db7",
+  "tier": "real_data",
+  "notes": "PROC SQL person-years (sum fu_yr group by exposure); mock cohort substitutes for external libname."
+}

@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-13T22:16:37.986816+00:00",
+  "_captured_run_id": "r_019ec30ed6cb7ec2b9fd1f50e2ff950f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA COX_severe_first",
+    "NOTE: PROC PHREG data=COX_severe_first",
+    "NOTE: PROC PHREG spec written to: ./ods_output/phreg_basic.spec.json",
+    "NOTE: PROC PHREG using Python wrapper"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

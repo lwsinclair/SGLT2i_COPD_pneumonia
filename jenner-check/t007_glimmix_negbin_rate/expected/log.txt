@@ -1,0 +1,23 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA copdex_S_anual_final
+
+NOTE: Processing inline DATALINES (67 lines)
+
+NOTE: Read 67 rows from DATALINES.
+NOTE: Wrote copdex_S_anual_final (67 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset A has 2 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=A
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: PROC GLIMMIX data=copdex_S_anual_final
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_negbin.spec.json

@@ -1,0 +1,23 @@
+        The PHREG Procedure        
+
+Criterion                     Value
+----------------------  -----------
+Number of Observations           40
+Number of Events                 11
+-2 LOG L                     52.848
+Convergence Status      0 Converged
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      4.6427         1      0.0312
+Wald                  4.0417         1      0.0444
+Score (Log-Rank)      4.6454         1      0.0311
+
+                                    Analysis of Maximum Likelihood Estimates                                    
+
+Parameter         DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+----------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+EXPOSURE_1         1  -1.39263         0.69271      4.0417      0.0444         0.248         0.064         0.966
+

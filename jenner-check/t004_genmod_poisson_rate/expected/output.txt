@@ -1,0 +1,33 @@
+      The GENMOD Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Response Variable        OUTCOME
+Distribution             poisson
+Link Function                log
+Number of Observations        40
+Offset Variable           LOG_FU
+
+   Analysis of Maximum Likelihood Parameter Estimates   
+
+Parameter    Estimate  Std Error  Chi-Square  Pr > ChiSq
+-----------  --------  ---------  ----------  ----------
+(Intercept)   -2.2189     0.3536     39.3870      <.0001
+EXPOSURE1     -1.2056     0.6770      3.1710      0.0750
+
+Criteria for Assessing Goodness of Fit
+
+Criterion          Value
+--------------  --------
+Deviance         25.2188
+Log Likelihood  -23.6094
+AIC              51.2188
+BIC              54.5965
+
+                      Least Squares Means                      
+
+Effect    Level     Estimate  Std Error  Chi-Square  Pr > ChiSq
+--------  --------  --------  ---------  ----------  ----------
+exposure  0          -2.2189     0.3536     39.3870      <.0001
+exposure  1          -3.4244     0.5774     35.1801      <.0001
